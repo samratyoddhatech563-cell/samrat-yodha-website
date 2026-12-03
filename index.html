@@ -165,7 +165,7 @@ body{background:radial-gradient(1200px 600px at 50% -10%,#1E47B8,transparent),#0
         </div>
       </div>
 
-      <div class="meta"><span>वर्ज़न: <span class="js-ver">v1.0</span></span><i></i><span>साइज़: <span class="js-size">48 MB</span></span></div>
+      <div class="meta"><span>वर्ज़न: <span class="js-ver">v1.0.0</span></span><i></i><span>साइज़: <span class="js-size">64.5 MB</span></span></div>
 
       <a class="dl js-dl" href="#"><svg><use href="#i-dl"/></svg>ऐप डाउनलोड करें (APK)</a>
       <button class="help" data-open="guide">इंस्टॉल करने में दिक्कत? यूज़र गाइड देखें</button>
@@ -219,7 +219,7 @@ body{background:radial-gradient(1200px 600px at 50% -10%,#1E47B8,transparent),#0
 
 <template id="t-versions" data-title="अपडेट / संस्करण">
   <ul class="ver">
-    <li><b>v1.0 <span class="badge">नया</span></b><span>पहला आधिकारिक संस्करण। साइज़ 48 MB.</span></li>
+    <li><b>v1.0.0 <span class="badge">नया</span></b><span>पहला आधिकारिक संस्करण। साइज़ 64.5 MB.</span></li>
   </ul>
   <p class="note">नया संस्करण आने पर वह इसी पेज पर मिलेगा। नई फ़ाइल डाउनलोड करके इंस्टॉल करने से ऐप अपडेट हो जाएगा।</p>
 </template>
@@ -236,9 +236,9 @@ body{background:radial-gradient(1200px 600px at 50% -10%,#1E47B8,transparent),#0
 {
   /* ▼▼ यहाँ APK फ़ाइल का लिंक, वर्ज़न और साइज़ बदलें ▼▼ */
   const APP = {
-    apk: "samrat-yodha-foundation-v1.0.apk",
-    version: "v1.0",
-    size: "48 MB"
+    apk: "samrat-yodha-foundation-v1.0.0.apk",
+    version: "v1.0.0",
+    size: "64.5 MB"
   };
   /* ▲▲ बस इतना ही बदलना है ▲▲ */
 
@@ -291,7 +291,7 @@ body{background:radial-gradient(1200px 600px at 50% -10%,#1E47B8,transparent),#0
     const a = document.createElement("a");
     a.href = full.href; a.download = full.pathname.split("/").pop() || "app.apk";
     document.body.appendChild(a); a.click(); a.remove();
-    toast("डाउनलोड शुरू हो रहा है… इंस्टॉल के लिए यूज़र गाइड देखें।");
+    toast("डाउनलोड शुरू हो गया। पूरा होने पर “Open” दबाकर ऐप इंस्टॉल करें।");
   }
 
   document.addEventListener("click", e => {
